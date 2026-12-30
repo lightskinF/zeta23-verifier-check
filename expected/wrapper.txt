@@ -1,0 +1,6 @@
+$ landrun-wrapper.sh --best-effort --ro / -- true
+error: unrecognized Landrun option --; update scripts/landrun-wrapper.sh
+exit 2
+$ landrun_wrapper_test.sh
+landrun-wrapper.sh checks passed
+exit 0
